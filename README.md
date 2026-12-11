@@ -57,9 +57,15 @@ gendiff --format json __tests__/__fixtures__/file1.json __tests__/__fixtures__/f
 gendiff __tests__/__fixtures__/file1.yaml __tests__/__fixtures__/file2.yaml
 ```
 
-Демонстрация работы: <https://asciinema.org/a/7WazSHDjvn1anHIS>
+### Демонстрации
 
-[![asciicast](https://asciinema.org/a/7WazSHDjvn1anHIS.svg)](https://asciinema.org/a/7WazSHDjvn1anHIS)
+Сравнение двух JSON-файлов: <https://asciinema.org/a/7WazSHDjvn1anHIS>
+
+[![asciicast JSON](https://asciinema.org/a/7WazSHDjvn1anHIS.svg)](https://asciinema.org/a/7WazSHDjvn1anHIS)
+
+Сравнение двух плоских YAML-файлов: <https://asciinema.org/a/DKps5LGctg9i4FU7>
+
+[![asciicast YAML](https://asciinema.org/a/DKps5LGctg9i4FU7.svg)](https://asciinema.org/a/DKps5LGctg9i4FU7)
 
 ---
 
