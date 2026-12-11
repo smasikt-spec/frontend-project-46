@@ -67,6 +67,10 @@ gendiff __tests__/__fixtures__/file1.yaml __tests__/__fixtures__/file2.yaml
 
 [![asciicast YAML](https://asciinema.org/a/DKps5LGctg9i4FU7.svg)](https://asciinema.org/a/DKps5LGctg9i4FU7)
 
+Сравнение двух файлов с вложенной структурой на JSON и YAML: <https://asciinema.org/a/YOKkkniJjZSJEhVX>
+
+[![asciicast recursive JSON and YAML](https://asciinema.org/a/YOKkkniJjZSJEhVX.svg)](https://asciinema.org/a/YOKkkniJjZSJEhVX)
+
 ---
 
 <details>
