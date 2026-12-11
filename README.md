@@ -13,16 +13,41 @@
 
 ## Установка
 
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
-
 ```bash
 git clone https://github.com/smasikt-spec/frontend-project-46.git
 cd frontend-project-46
+npm install
+npm link
 ```
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+```bash
+gendiff [options] <filepath1> <filepath2>
+```
+
+Сравнение двух JSON-файлов:
+
+```bash
+gendiff __tests__/__fixtures__/file1.json __tests__/__fixtures__/file2.json
+```
+
+```text
+{
+  - follow: false
+    host: hexlet.io
+  - proxy: 123.234.53.22
+  - timeout: 50
+  + timeout: 20
+  + verbose: true
+}
+```
+
+Формат вывода по умолчанию — `stylish`.
+
+Демонстрация работы: <https://asciinema.org/a/7WazSHDjvn1anHIS>
+
+[![asciicast](https://asciinema.org/a/7WazSHDjvn1anHIS.svg)](https://asciinema.org/a/7WazSHDjvn1anHIS)
 
 ---
 
