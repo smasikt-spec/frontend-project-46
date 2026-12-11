@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import buildDiff from './buildDiff.js'
+import formatStylish from './formatters/stylish.js'
 import parse from './parsers.js'
 
 const getFormat = (filepath) => path.extname(filepath).slice(1).toLowerCase()
@@ -12,7 +13,7 @@ const genDiff = (filepath1, filepath2) => {
   const firstData = parse(readFileSync(absolutePath1, 'utf-8'), getFormat(absolutePath1))
   const secondData = parse(readFileSync(absolutePath2, 'utf-8'), getFormat(absolutePath2))
 
-  return JSON.stringify(buildDiff(firstData, secondData), null, 2)
+  return formatStylish(buildDiff(firstData, secondData))
 }
 
 export default genDiff
