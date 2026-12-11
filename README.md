@@ -1,6 +1,7 @@
 # Вычислитель отличий (JS)
 
 [![hexlet-check](https://github.com/smasikt-spec/frontend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/smasikt-spec/frontend-project-46/actions)
+[![Node CI](https://github.com/smasikt-spec/frontend-project-46/actions/workflows/node-ci.yml/badge.svg)](https://github.com/smasikt-spec/frontend-project-46/actions/workflows/node-ci.yml)
 
 Узнаете, как создавать cli приложения, парсить и форматировать данные в json, yaml. Научитесь проектировать архитектуру приложений. А также писать unit-тесты.
 
@@ -26,7 +27,7 @@ npm link
 gendiff [options] <filepath1> <filepath2>
 ```
 
-Сравнение двух JSON-файлов:
+Поддерживаются входные форматы JSON и YAML. Сравнение двух JSON-файлов:
 
 ```bash
 gendiff __tests__/__fixtures__/file1.json __tests__/__fixtures__/file2.json
@@ -43,7 +44,18 @@ gendiff __tests__/__fixtures__/file1.json __tests__/__fixtures__/file2.json
 }
 ```
 
-Формат вывода по умолчанию — `stylish`.
+Формат вывода по умолчанию — `stylish`. Доступны также `plain` и `json`:
+
+```bash
+gendiff --format plain __tests__/__fixtures__/file1.json __tests__/__fixtures__/file2.json
+gendiff --format json __tests__/__fixtures__/file1.json __tests__/__fixtures__/file2.json
+```
+
+Сравнение двух YAML-файлов выполняется так же:
+
+```bash
+gendiff __tests__/__fixtures__/file1.yaml __tests__/__fixtures__/file2.yaml
+```
 
 Демонстрация работы: <https://asciinema.org/a/7WazSHDjvn1anHIS>
 
