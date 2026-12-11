@@ -1,5 +1,7 @@
 import { isDeepStrictEqual } from 'node:util'
 
+const isPlainObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value)
+
 const buildDiff = (firstData, secondData) => {
   const keys = [...new Set([...Object.keys(firstData), ...Object.keys(secondData)])].sort()
 
@@ -10,6 +12,14 @@ const buildDiff = (firstData, secondData) => {
 
     if (!Object.hasOwn(secondData, key)) {
       return { key, type: 'removed', value: firstData[key] }
+    }
+
+    if (isPlainObject(firstData[key]) && isPlainObject(secondData[key])) {
+      return {
+        key,
+        type: 'nested',
+        children: buildDiff(firstData[key], secondData[key]),
+      }
     }
 
     if (isDeepStrictEqual(firstData[key], secondData[key])) {
